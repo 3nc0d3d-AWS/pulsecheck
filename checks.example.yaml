@@ -1,0 +1,13 @@
+# Copy this file to checks.yaml and edit it for your environment.
+interval: 60            # seconds between poll cycles
+
+checks:
+  - name: example-site
+    url: https://example.com
+    expected_status: 200
+    timeout: 5
+
+  - name: github-api
+    url: https://api.github.com
+    expected_status: 200
+    timeout: 5
